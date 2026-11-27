@@ -12,7 +12,7 @@ widens and asks again (up to three times).
 
 | Part | Where |
 | --- | --- |
-| Web app (Vite + React) | `src/` — citizen alert, responder queue, incident map |
+| Web app (Vite + React) | `src/` - citizen alert, responder queue, incident map |
 | Database + API | Supabase project `atgqjrmcvpctywklfigb`, schema `securelink` (`backend/001_securelink.sql`) |
 | Escalation + lost-signal check | `pg_cron` job `securelink-tick`, every 30 s |
 | Live updates | Supabase Realtime private broadcast: `sl:agency:<id>`, `sl:user:<uid>`, `sl:area:<cell>`, `sl:ops` |
